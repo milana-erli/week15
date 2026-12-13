@@ -1,0 +1,21 @@
+{
+    "fName": "Milana",
+    "lName": "Erli",
+    "age": 23,
+    "email": "milana.erli@tktk.ee",
+    "skills": [
+        "Archicad",
+        "AutoCAD",
+        "SketchUp",
+        "Revit",
+        "Lumion",
+        "Blender",
+        "Figma",
+        "Procreate"
+    ],
+    "languages": [
+        "Estonian",
+        "Russian",
+        "English"
+    ]
+}
